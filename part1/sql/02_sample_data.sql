@@ -27,13 +27,28 @@ BEGIN;
 -- ---------------------------------------------------------------------
 -- Users
 -- ---------------------------------------------------------------------
+-- Password hashes must match the SHA-256 hexdigest used by the Part 2 Flask app
+-- (auth.py) so that the sample accounts in README can actually log in.
+-- The plaintext password equals the username (alice/alice, bob/bob, ...).
 INSERT INTO users (email, username, nickname, password_hash, created_at) VALUES
-    ('alice@nyu.edu',    'alice',  'Alice K.',  'hash_alice', NOW() - INTERVAL '60 days'),
-    ('bob@nyu.edu',      'bob',    'Bobby',     'hash_bob',   NOW() - INTERVAL '55 days'),
-    ('carol@nyu.edu',    'carol',  'Caro',      'hash_carol', NOW() - INTERVAL '50 days'),
-    ('david@nyu.edu',    'david',  'Dave',      'hash_david', NOW() - INTERVAL '40 days'),
-    ('eve@example.com',  'eve',    'Evie',      'hash_eve',   NOW() - INTERVAL '30 days'),
-    ('frank@coop.com',   'frank',  'Frankie',   'hash_frank', NOW() - INTERVAL '20 days');
+    ('alice@nyu.edu',    'alice',  'Alice K.',
+     '2bd806c97f0e00af1a1fc3328fa763a9269723c8db8fac4f93af71db186d6e90',
+     NOW() - INTERVAL '60 days'),
+    ('bob@nyu.edu',      'bob',    'Bobby',
+     '81b637d8fcd2c6da6359e6963113a1170de795e4b725b84d1e0b4cfd9ec58ce9',
+     NOW() - INTERVAL '55 days'),
+    ('carol@nyu.edu',    'carol',  'Caro',
+     '4c26d9074c27d89ede59270c0ac14b71e071b15239519f75474b2f3ba63481f5',
+     NOW() - INTERVAL '50 days'),
+    ('david@nyu.edu',    'david',  'Dave',
+     '07d046d5fac12b3f82daf5035b9aae86db5adc8275ebfbf05ec83005a4a8ba3e',
+     NOW() - INTERVAL '40 days'),
+    ('eve@example.com',  'eve',    'Evie',
+     '85262adf74518bbb70c7cb94cd6159d91669e5a81edf1efebd543eadbda9fa2b',
+     NOW() - INTERVAL '30 days'),
+    ('frank@coop.com',   'frank',  'Frankie',
+     '77646f5a4f3166637627abe998e7a1470fe72d8b430f067dafa86263f1f23f94',
+     NOW() - INTERVAL '20 days');
 
 -- ---------------------------------------------------------------------
 -- Workspaces
