@@ -4,7 +4,8 @@
 
 ```
 Snickr/
-├── README.md                    # (this file)
+├── README.md                    # Setup, sample accounts, quick start
+├── report.md                    # Final design document (Projects 1 & 2)
 ├── .gitignore
 ├── part1/                       # Project 1 deliverables (database)
 │   ├── sql/
@@ -12,8 +13,8 @@ Snickr/
 │   │   ├── 02_sample_data.sql   # Hand-crafted test data
 │   │   ├── 03_queries.sql       # 7 required queries (with placeholders)
 │   │   └── 04_test_queries.sql  # Same queries with concrete values
-│   ├── report/                  # ER diagram and report
-│   └── screenshots/             # pgAdmin query result screenshots
+│   ├── report/                  # Project 1 report (md and pdf)
+│   └── screenshots/             # ER diagram and pgAdmin query result screenshots
 └── part2/                       # Project 2 deliverables (Flask web app)
     ├── app.py                   # Entry point: creates Flask app, registers blueprints
     ├── auth.py                  # Register / login / logout / profile
